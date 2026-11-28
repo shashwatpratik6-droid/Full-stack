@@ -20,4 +20,3 @@ const fruits0bj = {
     0: "Mango",
     1: "Grapes"
 };
-console.log(,l;)
