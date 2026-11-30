@@ -11,12 +11,21 @@ function add(a,b){
     return ans;
 }
 
-function calculate(a,b){
-    const rex = add(a,b);
+function calculate(a,b,xyz){
+    const res = xyz(a,b);
     console.log(res);
 }
 
 const m = 10;
 const n = 20;
 
-calculate(m,n)
+const g = function (){
+    calculate(m,n,add)
+}
+const h = function (){
+    console.log("End")
+}
+
+
+setTimeout(g,3000)
+setTimeout(h,1000)
