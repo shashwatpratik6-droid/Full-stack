@@ -15,4 +15,6 @@ function startStopwatch(){
 
 function stopStopwatch(){
     clearInterval(id);
+    document.querySelector("button").disabled = false;
+    document.querySelectorAll("button")[1].disabled = true;
 }
