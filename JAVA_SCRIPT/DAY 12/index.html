@@ -7,7 +7,12 @@
 </head>
 <body>
     <h1>Hello</h1>
-    <input onkeyup="handleInput(event)">
+    <label for="name">Name:</label>
+    <input id="name" oninput="handleInput(event)">
+
+
+    <label for="fullName">Full name:</label>
+    <input id="fullName">
     <script src="eventListener.js"></script>
 </body>
 </html>

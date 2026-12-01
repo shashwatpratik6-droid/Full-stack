@@ -1,6 +1,6 @@
+
 function handleInput(ev){
-    console.log(ev.target.value)
-    if (ev.metakey==true && ev.key=="v"){
-        alert("Not allowed")
-    }
+    let x = document.getElementById("fullName")
+    x.value = ev.target.value
 }
+
