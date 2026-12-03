@@ -1,3 +1,6 @@
 function show(ev){
-    console.log(ev.target.value)
+    const oldValue = ev.target.value
+    const newValue = oldValue.toUpperCase()
+    ev.target.value = newValue
+    console.log(newValue)
 }
