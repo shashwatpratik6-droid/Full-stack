@@ -13,7 +13,7 @@ async function getData(){
 }
 
 getData();
-
+let div = document.querySelector("#list")
 function renderUI(data){
     console.log(data);
     const{ products } = data;
