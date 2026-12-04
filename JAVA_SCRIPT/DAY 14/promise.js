@@ -19,6 +19,9 @@ function renderUI(data){
     const{ products } = data;
     console.log(products);
     for(let i = 0;i<products.length;i++){
-        console.log(products[i].title,products[i].price)
+        const item = document.querySelectorAll(".hello")[i];
+        item.textContent = `Item ${i + 1}: ${products[i].title} - $${products[i].price}`;
+
+        console.log(products[i].title, products[i].price);
     }
 }
