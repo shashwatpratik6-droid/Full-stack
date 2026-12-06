@@ -21,5 +21,7 @@
 // b.x = 5;
 // console.log(a.x);
 
-if ("0") console.log("A");
-else console.log("B");
+// if ("0") console.log("A");
+// else console.log("B");
+
+console.log("5" + 3, "5" - 3);
