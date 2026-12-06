@@ -27,11 +27,19 @@
 // console.log("5" + 3, "5" - 3);
 // console.log(typeof NaN)
 
-var a = 1;
-function test() {
-  console.log(a);
-  if (false) {
-    var a = 2;
-  }
+// var a = 1;
+// function test() {
+//   console.log(a);
+//   if (false) {
+//     var a = 2;
+//   }
+// }
+// test();
+
+function change(obj) {
+  obj.x = 10;
+  obj = { x: 20 };
 }
-test();
+const o = { x: 1 };
+change(o);
+console.log(o.x);
