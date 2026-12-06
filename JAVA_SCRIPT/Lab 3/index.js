@@ -12,6 +12,11 @@
 // function add(a, b) { return a + b; }
 // console.log(add(2));
 
-const key = "age";
-const p = { age: 25 };
-console.log(p[key], p.key);
+// const key = "age";
+// const p = { age: 25 };
+// console.log(p[key], p.key);
+
+const a = { x: 1 };
+const b = a;
+b.x = 5;
+console.log(a.x);
