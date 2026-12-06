@@ -24,5 +24,14 @@
 // if ("0") console.log("A");
 // else console.log("B");
 
-console.log("5" + 3, "5" - 3);
-console.log(typeof NaN)
+// console.log("5" + 3, "5" - 3);
+// console.log(typeof NaN)
+
+var a = 1;
+function test() {
+  console.log(a);
+  if (false) {
+    var a = 2;
+  }
+}
+test();
