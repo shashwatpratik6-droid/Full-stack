@@ -16,7 +16,10 @@
 // const p = { age: 25 };
 // console.log(p[key], p.key);
 
-const a = { x: 1 };
-const b = a;
-b.x = 5;
-console.log(a.x);
+// const a = { x: 1 };
+// const b = a;
+// b.x = 5;
+// console.log(a.x);
+
+if ("0") console.log("A");
+else console.log("B");
