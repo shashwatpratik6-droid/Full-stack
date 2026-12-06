@@ -25,3 +25,4 @@
 // else console.log("B");
 
 console.log("5" + 3, "5" - 3);
+console.log(typeof NaN)
