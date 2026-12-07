@@ -36,10 +36,14 @@
 // }
 // test();
 
-function change(obj) {
-  obj.x = 10;
-  obj = { x: 20 };
-}
-const o = { x: 1 };
-change(o);
-console.log(o.x);
+// function change(obj) {
+//   obj.x = 10;
+//   obj = { x: 20 };
+// }
+// const o = { x: 1 };
+// change(o);
+// console.log(o.x);
+
+console.log(a, b);
+var a = 1;
+let b = 2;
