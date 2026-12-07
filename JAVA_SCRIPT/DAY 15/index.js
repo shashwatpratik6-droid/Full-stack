@@ -3,7 +3,11 @@ const URL = "https://api.github.com/users/shashwatpratik6-droid"
 async function main(){
     try {
         const res = await fetch(URL);
-        console.log(res);
+
+        if (!res.ok) {
+            throw new Error(`GitHub API returned ${res.status}`);
+        }
+
         const data = await res.json();
         renderUI(data);
     }
@@ -21,3 +25,5 @@ function renderUI(data) {
         <p>location: ${data.location}</p>
     `;
 }
+
+main();
