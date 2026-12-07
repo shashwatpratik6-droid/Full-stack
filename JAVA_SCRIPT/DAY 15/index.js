@@ -12,14 +12,12 @@ async function main(){
     }
 }
 
-main()
-
-function renderUI(data){
-    console.log(data);
-    const parent = document.getElementById("root")
+function renderUI(data) {
+    const parent = document.getElementById("root");
 
     parent.innerHTML = `
-    <h2>${data.name}</h2>
-    <img src=${data.avatar_url}" height="50">
-    <p>location: Delhi</p>`;
+        <h2>${data.name}</h2>
+        <img src="${data.avatar_url}" height="50" alt="GitHub avatar">
+        <p>location: ${data.location}</p>
+    `;
 }
